@@ -1,0 +1,1 @@
+La aplicación administrativa no es compatible con *Internet Explorer* **9** e anteriores, ya que hace uso, principalmente, de `FromData` para enviar archivos a travez de *XMLHttpRequest* (ajax).
