@@ -1,4 +1,4 @@
-Para crear la hoja de estilos **filmoteca.css** a partir de los los archivos Sass (.scss) debemos, parados en el directorio del proyecto, correr el siguiente comando en la terminal
+Para crear la hoja de estilos **filmoteca.css** a partir de los los archivos Sass (.scss) debemos, parados en el directorio del proyecto, correr el siguiente comando en la terminal.
 
 ```bash
 sass --watch public/assets/sass:public/assets/css
