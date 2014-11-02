@@ -10,4 +10,6 @@ Un resumen de los comandos más comunes y una breve descripción del problema qu
 * `php artisan migrate` Actualiza la base de datos. Resuelve: ausencia de tablas o columnas de la base de datos.
 * `composer update` Actualiza y descarga paquetes nuevos de PHP. Resuelve: archivos no encontrado.
 * `bower update` Actualiza y descarga paquetes de JavaScript. Resuelve: archivos no encontrados (errores en **firebug**)
-* `sass --watch public/assets/sass:public/assets/css` crea la hoja de estilos **filmoteca.css*. Resuelve: problemas de estilos.
+* `sass --watch public/assets/sass:public/assets/css` crea la hoja de estilos **filmoteca.css**. Resuelve: problemas de estilos.
+
+**Nota** : No importa sí los comandos anteriores son ejecutados o en la máquina virtual o en la máquina real, excepto `php artisan migrate`. El cual debe ser ejecutado en la máquina virtual.
