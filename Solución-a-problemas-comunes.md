@@ -12,4 +12,4 @@ Un resumen de los comandos más comunes y una breve descripción del problema qu
 * `bower update` Actualiza y descarga paquetes de JavaScript. Resuelve: archivos no encontrados (errores en **firebug**)
 * `sass --watch public/assets/sass:public/assets/css` crea la hoja de estilos **filmoteca.css**. Resuelve: problemas de estilos.
 
-**Nota** : No importa sí los comandos anteriores son ejecutados o en la máquina virtual o en la máquina real, excepto `php artisan migrate`. El cual debe ser ejecutado en la máquina virtual.
+**Nota**: No importa sí los comandos anteriores son ejecutados en la máquina virtual o en la máquina real.Excepto `php artisan migrate`, el cual debe ser ejecutado en la máquina virtual.
