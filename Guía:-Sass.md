@@ -15,11 +15,11 @@ Contenido
 
 CSS por si solo puede ser divertido, sin embargo las hojas de estilos se van haciendo más grandes, más complejas, y más difíciles de mantener. Aquí es donde un pre-procesador puede ser útil. Sass te deja usar características que aún no existen en CSS como variables, anidamiento, *mixins*, herencia y otros excelentes dulces que hacen escribir CSS divertido otra vez.
 
-Una vez que comiences a razonar "a la Sass", tomara tu archivo pre-procesado sass y lo guardará como un archivo CSS normal que puede usar en tu sitio web.
+Una vez que comiences a razonar "a la Sass", tomarás tu archivo pre-procesado sass y lo guardarás como un archivo CSS normal que puedes usar en tu sitio web.
 
 ## <span id="variables">Variables</span>
 
-Piensa en las variables como una forma para almacenar información que quieres re-utilizar a través  de toda tu hoja de estilos. Puedes almacenar cosas como colores, fuentes, o cualquier otro valor CSS que crear que querrás re-usar.
+Piensa en las variables como una forma para almacenar información que quieres re-utilizar a través de toda tu hoja de estilos. Puedes almacenar cosas como colores, fuentes, o cualquier otro valor CSS que creas que querrás re-usar.
 
 ```scss
 $font-stack:    Helvetica, sans-serif;
@@ -42,9 +42,9 @@ body {
 
 ## Anidación
 
-Cuando se scribe HTML probablemente has notado que tiene una jerarquía clara y visual. CSS, por otro lado, no la tiene.
+Cuando se escribe HTML probablemente has notado que tiene una jerarquía clara y visual. CSS, por otro lado, no la tiene.
 
-Sass te deja añadir tus selectores CSS en una forma que permite la misma visualización jerárquica que tu HTML. Estar consciente que un **exceso de reglas anidadas** resultara en un sobre-calificado CSS  que podría llevar a un difícil mantenimiento y generalmente es considerado una mala practica.
+Sass te deja añadir tus selectores CSS en una forma que permite la misma visualización jerárquica que tu HTML. Estar consciente que un **exceso de reglas anidadas** resultará en un sobre-calificado CSS que podría llevar a un difícil mantenimiento y generalmente es considerado una mala practica.
 
 **Nota:** Como regla no escrita, no se deben de tener más de 4 niveles de anidacion. Sin embargo, en ocasiones no es posible evitarlo.
 
@@ -67,7 +67,7 @@ nav {
   }
 }
 ```
-Notaras que los selectores `ul`, `li` y `a` están anidados dentro del selector `nav`. Esta es una gran forma de organizar tu CSS y hacerlo más fácil de leer. Cuando generas el css, conseguirás algo como esto:
+Notarás que los selectores `ul`, `li` y `a` están anidados dentro del selector `nav`. Esta es una gran forma de organizar tu CSS y hacerlo más fácil de leer. Cuando generas el css, conseguirás algo como esto:
 
 ```css
 
@@ -90,11 +90,11 @@ nav a {
 
 ## Parciales 
 
-Puedes crear archivos parciales de Sass que contengan pequeños trozos de CSS que puedes incluir en otros archivos Sass. Esta es una gran forma de modularizar tu CSS y ayuda a conservar las cosas fáciles para mantener. Un parcial es simplemente un archivo Sass prefijado con un guión bajo. Podrías llamarlo algo como `_partial.scss`. El guión bajo le permite saber a Sass que este archivo es solo un archivo parcial y que no debe ser generado un archivo CSS para el. Los archivos parciales de Sass son usados con la directiva `@import`.
+Puedes crear archivos parciales de Sass que contengan pequeños trozos de CSS que puedes incluir en otros archivos Sass. Esta es una gran forma de modularizar tu CSS y ayuda a conservar las cosas fáciles para mantener. Un parcial es simplemente un archivo Sass prefijado con un guión bajo. Podrías llamarlo algo como `_partial.scss`. El guión bajo le permite saber a Sass que este archivo es solo un archivo parcial y que no debe ser generado un archivo CSS para él. Los archivos parciales de Sass son usados con la directiva `@import`.
 
 ## Import
 
-CSS tiene una opción *import* que te deja dividir tu CSS en porciones más pequeñas y mantenibles. El único inconveniente es que cada ves que usa `@import` en CSS éste crea otra solicitud HTTP. Sass esta construido sobre la punta de el actual CSS `@import` pero en vez de requerir una solicitud HTTP, Sass tomara el archivo que quieres importar y lo combinara con el archivo que tu estás importando así puedes servir un único archivo al navegador.
+CSS tiene una opción *import* que te deja dividir tu CSS en porciones más pequeñas y mantenibles. El único inconveniente es que cada ves que usa `@import` en CSS éste crea otra solicitud HTTP. Sass esta construido sobre la punta del actual CSS `@import` pero en vez de requerir una solicitud HTTP, Sass tomará el archivo que quieres importar y lo combinará con el archivo que tu estás importando así puedes servir un único archivo al navegador.
 
 Digamos que tienes un par de archivos Sass, `_reset.scss` y `base.scss`. Nosotros queremos importar `_reset.scss` en `base.scss`.
 
@@ -121,7 +121,7 @@ body {
 }
 ```
 
-Note que estamos usando `@import 'reset';` en el archivo `base.scss`. Cuando importas un archivo no necesitas incluir la extensión `.scss`. Sass es inteligente y lo descubrirá por ti. Cuando generes el CSS conseguiras:
+Nota que estamos usando `@import 'reset';` en el archivo `base.scss`. Cuando importas un archivo no necesitas incluir la extensión `.scss`. Sass es inteligente y lo descubrirá por ti. Cuando generes el CSS conseguiras:
 
 ```css
 html, body, ul, ol {
