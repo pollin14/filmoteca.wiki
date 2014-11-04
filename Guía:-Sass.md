@@ -13,7 +13,7 @@ Contenido
 
 ## Pre-procesamiento
 
-CSS por si solo puede ser divertido, sin embargo las hojas de estilos se van haciendo más grandes, más complejas, y más difíciles de mantener. Aquí es donde un pre-procesador puede ser útil. Sass te deja usa características que aun no existen en CSS como variables, anidamiento, *mixins*, herencia y otros excelentes dulces que hacen escribir CSS divertido otra vez.
+CSS por si solo puede ser divertido, sin embargo las hojas de estilos se van haciendo más grandes, más complejas, y más difíciles de mantener. Aquí es donde un pre-procesador puede ser útil. Sass te deja usar características que aún no existen en CSS como variables, anidamiento, *mixins*, herencia y otros excelentes dulces que hacen escribir CSS divertido otra vez.
 
 Una vez que comiences a razonar "a la Sass", tomara tu archivo pre-procesado sass y lo guardará como un archivo CSS normal que puede usar en tu sitio web.
 
