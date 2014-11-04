@@ -6,7 +6,7 @@ Contenido
 + <a href="#pre-procesamiento">Pre-procesamiento</a>
 + <a href="#variables">Variables</a>
 + <a href="#anidación">Anidación</a>
-+ <a href="#parciales">parciales</a>
++ <a href="#parciales">Parciales</a>
 + <a href="#import">Import</a>
 
 # Sass básico
