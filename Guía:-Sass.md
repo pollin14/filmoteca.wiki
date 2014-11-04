@@ -1,18 +1,24 @@
 Está es una traducción de la guía oficial de [Sass](http://sass-lang.com/guide). 
 
+Contenido
+
+
++ <a href="#preprocessing">Pre-procesamiento</a>
++ <a href="#variables">Variables</a>
+
 # Sass básico
 
-## Pre-procesamiento
+## <span id="preprocessing">Pre-procesamiento</span>
 
 CSS por si solo puede ser divertido, sin embargo las hojas de estilos se van haciendo más grandes, más complejas, y más difíciles de mantener. Aquí es donde un pre-procesador puede ser útil. Sass te deja usa características que aun no existen en CSS como variables, anidamiento, *mixins*, herencia y otros excelentes dulces que hacen escribir CSS divertido otra vez.
 
 Una vez que comiences a razonar "a la Sass", tomara tu archivo pre-procesado sass y lo guardará como un archivo CSS normal que puede usar en tu sitio web.
 
-## Variables
+## <span id="variables">Variables</span>
 
 Piensa en las variables como una forma para almacenar información que quieres re-utilizar a través  de toda tu hoja de estilos. Puedes almacenar cosas como colores, fuentes, o cualquier otro valor CSS que crear que querrás re-usar.
 
-```sass
+```scss
 $font-stack:    Helvetica, sans-serif;
 $primary-color: #333;
 
@@ -41,7 +47,7 @@ Sass te deja añadir tus selectores CSS en una forma que permite la misma visual
 
 Con esto en mente, aquí esta un ejemplo de algunos típicos estilos para la navegación de un sitio.
 
-```css
+```scss
 nav {
   ul {
     margin: 0;
@@ -89,7 +95,7 @@ CSS tiene una opción *import* que te deja dividir tu CSS en porciones más pequ
 
 Digamos que tienes un par de archivos Sass, `_reset.scss` y `base.scss`. Nosotros queremos importar `_reset.scss` en `base.scss`.
 
-```sass
+```scss
 //__reset.scss
 html,
 body,
