@@ -3,12 +3,15 @@ Está es una traducción de la guía oficial de [Sass](http://sass-lang.com/guid
 Contenido
 
 
-+ <a href="#preprocessing">Pre-procesamiento</a>
++ <a href="#pre-procesamiento">Pre-procesamiento</a>
 + <a href="#variables">Variables</a>
++ <a href="#anidación">Anidación</a>
++ <a href="#parciales">parciales</a>
++ <a href="#import">Import</a>
 
 # Sass básico
 
-## <span id="preprocessing">Pre-procesamiento</span>
+## Pre-procesamiento
 
 CSS por si solo puede ser divertido, sin embargo las hojas de estilos se van haciendo más grandes, más complejas, y más difíciles de mantener. Aquí es donde un pre-procesador puede ser útil. Sass te deja usa características que aun no existen en CSS como variables, anidamiento, *mixins*, herencia y otros excelentes dulces que hacen escribir CSS divertido otra vez.
 
