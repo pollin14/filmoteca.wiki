@@ -8,6 +8,7 @@ Contenido
 + <a href="#anidación">Anidación</a>
 + <a href="#parciales">Parciales</a>
 + <a href="#import">Import</a>
++ <a href="#mixins">Mixins</a>
 
 # Sass básico
 
@@ -134,4 +135,29 @@ body {
   background-color: #efefef;
 }
 ```
+#Mixins
+
+Algunas cosas en CSS son un poco tediosas de escribir, especialmente con CSS3 y los muchos prefijos de navegadores que existen. Un *mixin* te deja hacer grupos de declaraciones CSS que puedes reusar a través de todo tu sitio. Inclusive puedes pasarle valores para hacer tus *mixin* más flexible. Un buen uso de a *mixin* es para prefijos de los navegadores. Aquí esta un ejemplo para `border-radius`.
+
+```scss
+@mixin border-radius($radius) {
+  -webkit-border-radius: $radius;
+     -moz-border-radius: $radius;
+      -ms-border-radius: $radius;
+          border-radius: $radius;
+}
+
+.box { @include border-radius(10px); }
+```
+Para crear un *mixin* usas la directiva `@mixin` y le das un nombre. Hemos llamado a nuestro *mixin* `border-radius`. También estamos usando la variable `$radius` dentro de los parentesis asì podemos pasarle el radio que deseemos. Después de que creas tu *mixin*, puedes usarlo como una declaración CSS comenzando con la directiva `@include` seguido por el nombre del *mixin*. Cuando tu CSS es generado se verá como esto:
+
+```scss
+.box {
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  border-radius: 10px;
+}
+
+``` 
 
