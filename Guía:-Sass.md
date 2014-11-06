@@ -1,6 +1,6 @@
 Está es una traducción de la guía oficial de [Sass](http://sass-lang.com/guide). 
 
-Contenido
+## Contenido
 
 
 + <a href="#pre-procesamiento">Pre-procesamiento</a>
@@ -9,6 +9,8 @@ Contenido
 + <a href="#parciales">Parciales</a>
 + <a href="#import">Import</a>
 + <a href="#mixins">Mixins</a>
++ <a href="#extend/herencia">Extend/Herencia</a>
++ <a href="#operadores">Operadores</a>
 
 # Sass básico
 
@@ -160,7 +162,7 @@ Para crear un *mixin* usas la directiva `@mixin` y le das un nombre. Hemos llama
 }
 
 ``` 
-## Extend/Inheritance
+## Extend/Herencia
 
 Esta es una de las más útiles características de Sass. Usa `@extend` te deja compartir un conjunto de propiedades CSS de un selector a otro. Ayuda a mantener tu Sass muy [DRY](http://es.wikipedia.org/wiki/No_te_repitas) (del inglés Don't Repeat Yourself). En nuestro ejemplo vamos a crear una serie simple de mensajes para errores, advertencias y exitos.
 
