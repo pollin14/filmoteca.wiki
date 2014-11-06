@@ -10,7 +10,7 @@ Está es una traducción de la guía oficial de [Sass](http://sass-lang.com/guid
 + <a href="#parciales">Parciales</a>
 + <a href="#import">Import</a>
 + <a href="#mixins">Mixins</a>
-+ <a href="#extend/herencia">Extend/Herencia</a>
++ <a href="#extendherencia">Extend/Herencia</a>
 + <a href="#operadores">Operadores</a>
 
 ## Pre-procesamiento
