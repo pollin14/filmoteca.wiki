@@ -1,7 +1,8 @@
 Está es una traducción de la guía oficial de [Sass](http://sass-lang.com/guide). 
 
-## Contenido
+# Sass básico
 
+## Contenido
 
 + <a href="#pre-procesamiento">Pre-procesamiento</a>
 + <a href="#variables">Variables</a>
@@ -11,8 +12,6 @@ Está es una traducción de la guía oficial de [Sass](http://sass-lang.com/guid
 + <a href="#mixins">Mixins</a>
 + <a href="#extend/herencia">Extend/Herencia</a>
 + <a href="#operadores">Operadores</a>
-
-# Sass básico
 
 ## Pre-procesamiento
 
