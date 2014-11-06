@@ -135,7 +135,7 @@ body {
   background-color: #efefef;
 }
 ```
-#Mixins
+## Mixins
 
 Algunas cosas en CSS son un poco tediosas de escribir, especialmente con CSS3 y los muchos prefijos de navegadores que existen. Un *mixin* te deja hacer grupos de declaraciones CSS que puedes reusar a través de todo tu sitio. Inclusive puedes pasarle valores para hacer tus *mixin* más flexible. Un buen uso de a *mixin* es para prefijos de los navegadores. Aquí esta un ejemplo para `border-radius`.
 
@@ -160,4 +160,89 @@ Para crear un *mixin* usas la directiva `@mixin` y le das un nombre. Hemos llama
 }
 
 ``` 
+## Extend/Inheritance
+
+Esta es una de las más útiles características de Sass. Usa `@extend` te deja compartir un conjunto de propiedades CSS de un selector a otro. Ayuda a mantener tu Sass muy [DRY](http://es.wikipedia.org/wiki/No_te_repitas) (del inglés Don't Repeat Yourself). En nuestro ejemplo vamos a crear una serie simple de mensajes para errores, advertencias y exitos.
+
+```scss
+.message {
+  border: 1px solid #ccc;
+  padding: 10px;
+  color: #333;
+}
+
+.success {
+  @extend .message;
+  border-color: green;
+}
+
+.error {
+  @extend .message;
+  border-color: red;
+}
+
+.warning {
+  @extend .message;
+  border-color: yellow;
+}
+```
+
+Lo que el código de arriba hace es permitir te tomar las propiedades en `.message` y aplicarlos a `.success`, `.error` y `warning`. La magia pasa con el CSS generado, y esto te ayuda a evitar tener que escribir múltiples nombres de clases en elementos HTML. Ésto es como se veria:
+
+```scss
+.message, .success, .error, .warning {
+  border: 1px solid #cccccc;
+  padding: 10px;
+  color: #333;
+}
+
+.success {
+  border-color: green;
+}
+
+.error {
+  border-color: red;
+}
+
+.warning {
+  border-color: yellow;
+}
+```
+## Operadores
+
+Haciendo matemáticas en tu CSS es muy útil. Sass tiene un unas cuantos operadores matemáticos como `+`, `-`,`*`,`/` y `%`. En nuestro ejemplo vamos a hacer algunas matemáticas simples para calcular anchuras para una etiqueta `aside` y una etiqueta `article`.
+
+```scss
+.container { width: 100%; }
+
+article[role="main"] {
+  float: left;
+  width: 600px / 960px * 100%;
+}
+
+aside[role="complimentary"] {
+  float: right;
+  width: 300px / 960px * 100%;
+}
+```
+Hemos creado rejilla responsiva muy simple, basado en 960px. Las operaciones en Sass nos dejan hacer cosas como tomar valores en píxeles y convertirlos a porcentajes sin mucha dificultad. El CSS generado se ve como:
+```scss
+.container {
+  width: 100%;
+}
+
+article[role="main"] {
+  float: left;
+  width: 62.5%;
+}
+
+aside[role="complimentary"] {
+  float: right;
+  width: 31.25%;
+}
+```
+
+Para más detalles y características avanzadas leer la documentación (http://sass-lang.com/documentation/file.SASS_REFERENCE.html)[http://sass-lang.com/documentation/file.SASS_REFERENCE.html]
+
+
 
