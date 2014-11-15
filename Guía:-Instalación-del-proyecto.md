@@ -19,13 +19,13 @@ Para poder compartir el código con el resto del equipo se utilizará el servici
 
 Una vez que se tenga la cuenta en _github_ hay que generar las llaves. Primeramente debemos estar parados en el directorio __.ssh__. Para hacer esto ejecutamos el comando:
 
-``` 
+```bash
 cd ~/.ssh 
 ```
 
 Ahora podemos generar las llaves con el comando (pon tu email):
 
-``` 
+```bash
 ssh-keygen -t rsa -C "your_email@example.com" 
 ```
 
@@ -33,11 +33,11 @@ Este comando te pedirá un nombre para las llaves, a este archivo le llamaremos 
 
 Ahora agregamos las llaves al agente de llaves con los siguientes comandos
 
-``` 
+```bash
 eval `ssh-agent -s` 
 ```
 
-```
+```bash
  ssh-add ~/.ssh/github_rsa 
 ```
 
@@ -45,7 +45,7 @@ Por último, debemos copiar al portapapeles todo el contenido **github_rsa.pub**
 
 Podemos hacerlo con el comando
 
-``` 
+```bash
 xclip -sel clip < ~/.ssh/github_rsa.pub 
 ```
 
@@ -69,7 +69,7 @@ Referencia: [Generando llaves de SSH](https://help.github.com/articles/generatin
 
 Estando en la carpeta donde se desea almacenar el proyecto ejecutar
 
-```
+```bash
  git clone git@github.com:pollin14/filmoteca.git 
 ```
 
@@ -77,7 +77,7 @@ Este comando creará una carpeta llamada __filmoteca__ la cual contendrá todo e
 
 Después entramos a la carpeta __filmoteca__ y ejecutar
 
-``` 
+``` bash
 vagrant up 
 ```
 
@@ -87,12 +87,13 @@ Cuando el comando termine, tenemos que apagar y reiniciar la máquina virtual (e
 
 Una vez que la máquina virtual esté iniciada se podrán ver los archivos de servidor poniendo la IP **192.168.33.11** en el navegador. Podremos ver el sitio entrando a **192.168.33.11/filmoteca/public**. No obstante, deseamos entrar al sitio escribiendo en el navegador **filmoteca.dev** (dev es la abreviación de *development*, desarrollo en español). Para lograr esto debemos correr el primer comando si usamos *linux* y el segundo si usamos *mac*
 
-```
+```bash
 sudo echo '192.168.33.11 filmoteca.dev' >> /etc/hosts
 ```
 
-```
+``` bash
 sudo echo '192.168.33.11 filmoteca.dev' >> /private/etc/hosts
+```
 
 ## Notas finales
 
