@@ -2,6 +2,7 @@
 
 * <a href="#introducción">Introducción</a>
 * <a href="#requisitos">Requisitos</a>
+* <a href="#instalación-de-github">Configuración de github</a>
 * <a href="#instalación-del-proyecto">Instalación del proyecto</a>
 * <a href="#notas-finales">Notas finales</a>
 
