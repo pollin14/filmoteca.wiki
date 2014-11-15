@@ -11,7 +11,7 @@
 
 Aqui se describe únicamente como instalar las herramientas minimas para desarrollar el proyecto y no como usar cada una de estás.
 
-# Instalación de Git, NodeJs, Virtual Box y Vagrant
+## Instalación de Git, NodeJs, Virtual Box y Vagrant
 
 Todos estos paquete son faciles de instalar porque todos tienen un instalador comun y corriente para Mac y Linux Así que el procedimiento de instlación consiste en descargar el instalador correspondiente al tu sistema y usarlo.
 
