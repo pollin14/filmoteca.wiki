@@ -1,13 +1,28 @@
 ## Contenido
 
 * <a href="#introducción">Introducción</a>
-* <a href="#instalación-de-composer">Instalación de Composer</a>
-   * <a href="#nota-para-mac">Nota para Mac</a>
-* <a href="#instalación-de-git-y-nodejs">Instalación de Git y NodeJs</a>
-* <a href="#instalación-de-bower">Instalación de Bower.</a>
-* <a href="#instalación-de-vagrant">Instalación de Vagrant.</a>
+* <a href="#instalación-de-git-nodejs-virtual-box-y-vagrant">Instalación de Git, NodeJs, Virtual Box y Vagrant</a>
+* <a href="#administradores-de-paquetes">Administradores de paquetes</a>
+   * <a href="#instalación-de-composer">Instalación de Composer</a>
+      * <a href="#nota-para-mac">Nota para Mac</a>
+   * <a href="#instalación-de-bower">Instalación de Bower.</a>
 
 ## Introducción
+
+Aqui se describe únicamente como instalar las herramientas minimas para desarrollar el proyecto y no como usar cada una de estás.
+
+# Instalación de Git, NodeJs, Virtual Box y Vagrant
+
+Todos estos paquete son faciles de instalar porque todos tienen un instalador comun y corriente para Mac y Linux Así que el procedimiento de instlación consiste en descargar el instalador correspondiente al tu sistema y usarlo.
+
+Los enlaces de descarga para cada uno ellos se lista abajo.
+
+* Git: [http://git-scm.com/download/](http://git-scm.com/download/)
+* NodeJs: [http://nodejs.org/](http://nodejs.org/)
+* Virtual Box: [https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/wiki/Downloads)
+* Vagrant: https://www.vagrantup.com/downloads](https://www.vagrantup.com/downloads)
+
+## Administradores de paquetes
 
 *Composer* y *Bower* se encargan de administrar los paquetes de los cuales depende tu proyecto. Sin ellos se tendrían que descargar todos estos paquetes a mano. Algo muy laborioso. 
 
@@ -15,7 +30,9 @@ Composer se encarga de administrar aquellos paquetes de PHP, mientras que Bower 
 
 Se puede ver la lista de dependencias de Composer y Bower en `composer.json` y `public/bower.json` respectivamente.
 
-## Instalación de Composer
+### Instalación de Composer
+
+**Requerimientos**: PHP
 
 Para instalar composer en Linux o Mac (ver nota) se debem de correr los siguientes dos comandos:
 
@@ -39,13 +56,10 @@ Así que para usar el PHP de MAMP y no el de *OS X* se debera hacer lo siguiente
 
 Una ves echo esto, podras instalar composer con las instrucciones anteriores.
 
-## Instalación de Git y NodeJs
-Bower require **Git** y **NodeJs**. Para instalarlos en Mac, hay que descargar el instalador para git desde [http://git-scm.com/download/](http://git-scm.com/download/) y para Nodejs desde [http://nodejs.org/](http://nodejs.org/) y ejecutar cada uno.
+### Instalación de Bower
 
-## Instalación de Bower
+**Requerimientos**: Git y NodeJs.
 
 En Linux, hay que correr el comando `sudo apt-get install git nodejs` para instalar ambos.
 
 Una ves instalador basta correr `sudo npm install -g bower` para instalar bower en el sistema. Para verificar la instalación correr el comando `bower -v` para ver la version instalada.
-
-## Instalación de Vagrant
