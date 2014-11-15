@@ -5,6 +5,7 @@
    * <a href="#nota-para-mac">Nota para Mac</a>
 * <a href="#instalación-de-git-y-nodejs">Instalación de Git y NodeJs</a>
 * <a href="#instalación-de-bower">Instalación de Bower.</a>
+* <a href="#instalación-de-vagrant">Instalación de Vagrant.</a>
 
 ## Introducción
 
@@ -41,8 +42,10 @@ Una ves echo esto, podras instalar composer con las instrucciones anteriores.
 ## Instalación de Git y NodeJs
 Bower require **Git** y **NodeJs**. Para instalarlos en Mac, hay que descargar el instalador para git desde [http://git-scm.com/download/](http://git-scm.com/download/) y para Nodejs desde [http://nodejs.org/](http://nodejs.org/) y ejecutar cada uno.
 
-## Instalación de bower
+## Instalación de Bower
 
 En Linux, hay que correr el comando `sudo apt-get install git nodejs` para instalar ambos.
 
 Una ves instalador basta correr `sudo npm install -g bower` para instalar bower en el sistema. Para verificar la instalación correr el comando `bower -v` para ver la version instalada.
+
+## Instalación de Vagrant
