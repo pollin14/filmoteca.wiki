@@ -2,7 +2,7 @@ Contenido
 
 * <a href="#introducción">Introducción</a>
 * <a href="#instalación-de-composer">Instalación de Composer</a>
-   * < href="#nota-para-mac">Nota para Mac</a>
+   * <a href="#nota-para-mac">Nota para Mac</a>
 * <a href="#instalación-de-git-y-nodejs">Instalación de Git y NodeJs</a>
 * <a href="#instalación-de-bower">Instalación de Bower.</a>
 
