@@ -1,7 +1,9 @@
 Contenido
 
 * <a href="#introducción">Introducción</a>
-* <a href="#instalación-de-compser">Instalación de Composer</a>
+* <a href="#instalación-de-composer">Instalación de Composer</a>
+   * < href="#nota-para-mac">Nota para Mac</a>
+* <a href="#instalación-de-git-y-nodejs">Instalación de Git y NodeJs</a>
 * <a href="#instalación-de-bower">Instalación de Bower.</a>
 
 ## Introducción
@@ -36,10 +38,10 @@ Así que para usar el PHP de MAMP y no el de *OS X* se debera hacer lo siguiente
 
 Una ves echo esto, podras instalar composer con las instrucciones anteriores.
 
+## Instalación de Git y NodeJs
+Bower require **Git** y **NodeJs**. Para instalarlos en Mac, hay que descargar el instalador para git desde [http://git-scm.com/download/](http://git-scm.com/download/) y para Nodejs desde [http://nodejs.org/](http://nodejs.org/) y ejecutar cada uno.
 
 ## Instalación de bower
-
-Bower require **git** y **nodejs**. Para instalarlos en Mac, hay que descargar el instalador para git desde [http://git-scm.com/download/](http://git-scm.com/download/) y para Nodejs desde [http://nodejs.org/](http://nodejs.org/) y ejecutar cada uno.
 
 En Linux, hay que correr el comando `sudo apt-get install git nodejs` para instalar ambos.
 
