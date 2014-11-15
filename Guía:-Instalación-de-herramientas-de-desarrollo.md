@@ -1,4 +1,4 @@
-Contenido
+## Contenido
 
 * <a href="#introducción">Introducción</a>
 * <a href="#instalación-de-composer">Instalación de Composer</a>
