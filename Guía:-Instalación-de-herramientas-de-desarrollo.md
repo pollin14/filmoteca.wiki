@@ -32,7 +32,7 @@ Se puede ver la lista de dependencias de Composer y Bower en `composer.json` y `
 
 ### Instalación de Composer
 
-**Requerimientos**: PHP
+**Requerimientos**: PHP, curl
 
 Para instalar composer en Linux o Mac (ver nota) se debem de correr los siguientes dos comandos:
 
