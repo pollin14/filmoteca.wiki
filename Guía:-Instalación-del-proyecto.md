@@ -8,7 +8,7 @@
 
 ## Introducción
 
-Aquí se describe como instalar este proyecto para su desarrollo.
+Aquí se describe como instalar este proyecto para ser probado y desarrollado.
 
 ## Requisitos.
 
