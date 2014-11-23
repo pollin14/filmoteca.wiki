@@ -4,6 +4,7 @@
 * <a href="#requisitos">Requisitos</a>
 * <a href="#instalación-de-github">Configuración de github</a>
 * <a href="#instalación-del-proyecto">Instalación del proyecto</a>
+* <a href="#configuración">Configuración</a>
 * <a href="#notas-finales">Notas finales</a>
 
 ## Introducción
@@ -94,6 +95,16 @@ sudo echo '192.168.33.11 filmoteca.dev' >> /etc/hosts
 
 ``` bash
 sudo echo '192.168.33.11 filmoteca.dev' >> /private/etc/hosts
+```
+
+## Configuración
+
+Hay que realizar un par de configuraciones manualmente. La primera es crear el usuario que sera el administrador.
+
+Para lograr esto correr el comando con la información adecuada.
+
+```bash
+php artisan create:user username email password Admin
 ```
 
 ## Notas finales
