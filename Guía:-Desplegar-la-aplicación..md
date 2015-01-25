@@ -1,6 +1,6 @@
 * [Requerimientos](#requerimientos)
 * [Preparando los archivos](#preparando-los-archivos)
-* [Configuración de la base de datos y correo electrónico](configuracion-de-la-base-de-datos-y-correo-electronico)
+* [Configuración de la base de datos y correo electrónico](#configuración-de-la-base-de-datos-y-correo-electrónico)
 
 Esta guía describe como desplegar (deploying) la aplicación en el servidor de producción. Se asume que se tiene acceso por **ssh** para poder ejecutar un comando de instalación incluido en el proyecto.
 
