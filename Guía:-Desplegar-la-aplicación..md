@@ -1,4 +1,4 @@
-## Contenido 
+## Contenido
 
 * [Introducción](#introduccion)
 * [Requerimientos](#requerimientos)
@@ -13,7 +13,7 @@ Esta guía describe como desplegar (deploying) la aplicación en el servidor de 
 
 ## Requerimientos
 
-Primeramente, se debe tener instalados **git**, **bower** y **composer**. Ver la [Guía: Instalación de herramientas de desarrollo](https://github.com/pollin14/filmoteca/wiki/Gu%C3%ADa:-Instalaci%C3%B3n-de-herramientas-de-desarrollo).
+Primeramente, se debe tener instalados **git**, **bower** y **composer**. Ver la [Guía: Instalación de herramientas de desarrollo](https://github.com/pollin14/filmoteca/wiki/Gu%C3%ADa:-Instalaci%C3%B3n-de-herramientas-de-desarrollo). Sí no es posible instalar estas herramientas ir
 
 Por otra parte el servidor donde se desplegará la página debe tener lo listado en [Requerimientos del sistema](https://github.com/pollin14/filmoteca/wiki/Requerimientos-del-sistema.)
 
@@ -50,10 +50,23 @@ Los archivos de los recursos (portadas de películas, pdf de catéleras, etc.) s
 
 ## Subiendo los archivos
 
-El último paso e subir todos los archivos de la carpeta filmoteca al servidor.
+Ahora hay que subir todos los archivos al servidor. Esto se puede hacer por **ssh** y por **ftp**.
 
 ## Instalando el proyecto en el servidor
 
-Solo basta subir todos los archivos de la carpeta *filmoteca* al servidor. Después de hacerlo, hay que entrar por *ssh*, ir a la carpeta *filmoteca* y correr el comando `php artisan filmoteca:install` y seguir las instrucciones en pantalla.
+Sí **bower**, **composer** y **git** estan instalados en el servidor `php artisan filmoteca:install`. Este comando pedira unos cuantos datos. Entre ellos el usuario y contraseña del administrador del sitio.
 
-En este momento el proyecto esta listo para ser usado. Por otro lado, si se tenia un *respaldo* de datos capturados en la base de datos de alguna máquina este es el momento para restaurarlos. Es importante, solo copiar las tablas necesarias y no toda la base de datos, ya que se sobreescribira el usuario administrador y la tabla de migraciones. Tener cuidado.
+Sí los programas anteriores no estan instalados en el servidor, se tiene que correr los siguientes comandos uno tras otro en la carpeta del sitio. En el segundo comando se deben sustituir el `username`, `password` e `email` por los datos verdaderos.
+
+```bash
+php artisan syntara:install
+
+php artisan create:user username=nombre_del_administrador password=contraseña_del_administrador email=correo_del_aministrador group=admin
+
+php artisan migrate
+
+```
+
+## Cargando base de datos
+
+Si se tiene un *respaldo* de datos capturados en la base de datos de alguna máquina este es el momento para restaurarlos. Es importante, solo copiar las tablas necesarias y no toda la base de datos, ya que se sobreescribira el usuario administrador y la tabla de migraciones. Tener cuidado.
