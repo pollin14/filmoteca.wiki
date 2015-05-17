@@ -50,11 +50,11 @@ Los archivos de los recursos (portadas de películas, pdf de catéleras, etc.) s
 
 ## Subiendo los archivos
 
-Ahora hay que subir todos los archivos al servidor. Esto se puede hacer por **ssh** y por **ftp**.
+Ahora hay que subir todos los archivos que se encuentran dentro de la carpeta filmoteca a la carpeta correspondiente en el servidor.
 
 ## Instalando el proyecto en el servidor
 
-Sí **bower**, **composer** y **git** estan instalados en el servidor `php artisan filmoteca:install`. Este comando pedira unos cuantos datos. Entre ellos el usuario y contraseña del administrador del sitio.
+Entrar a la carpeta donde se subierón los archivos. Sí **bower**, **composer** y **git** estan instalados en el servidor `php artisan filmoteca:install`. Este comando pedira unos cuantos datos. Entre ellos el usuario y contraseña del administrador del sitio.
 
 Sí los programas anteriores no estan instalados en el servidor, se tiene que correr los siguientes comandos uno tras otro en la carpeta del sitio. En el segundo comando se deben sustituir el `username`, `password` e `email` por los datos verdaderos.
 
