@@ -12,6 +12,8 @@ Sí se coloca un slug incorrecto para alguna página entonces existirán links r
 
 ## Slugs para las secciones de la página de inicio
 
+Cada sección en la página de inicio tiene un slug que la identifica de manera única de las demás.
+
 ### Filmoteca Invita
 
 * filmoteca-invita-1
@@ -38,3 +40,4 @@ Sí se coloca un slug incorrecto para alguna página entonces existirán links r
 * Carrusel pincipal: **home**
 * Carrusel visita: **visita**
 * Carrusel recomendaciones: **recomendaciones**
+
