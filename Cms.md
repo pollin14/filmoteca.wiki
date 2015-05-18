@@ -1,5 +1,3 @@
-# CMS
-
 ## Slugs para las páginas.
 
 El *slug* de una página estatica es la parte de la url que la identifica de las demás. Por ejemplo:
