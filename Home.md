@@ -1,2 +1,11 @@
 # Indice
-* Solución a problemas comunes.
+
+1. 
+* Guías
+   1. [Comandos básicos de terminal](https://github.com/pollin14/filmoteca/wiki/Gu%C3%ADa:-Comando-b%C3%A1sicos-de-terminal)
+   * [Conectarse a la base de datos usando MySqlWorkbench](https://github.com/pollin14/filmoteca/wiki/Gu%C3%ADa:-Conectarse-a-la-base-de-datos-de-la-m%C3%A1quina-virtual-usando-MySQL-Workbench) 
+   * [Despliegue de la aplicación](https://github.com/pollin14/filmoteca/wiki/Gu%C3%ADa:-Desplegar-la-aplicaci%C3%B3n.)
+  * [Instalación de herramientas de desarrollo](https://github.com/pollin14/filmoteca/wiki/Gu%C3%ADa:-Instalaci%C3%B3n-de-herramientas-de-desarrollo)
+  * [Instalación del proyecto](https://github.com/pollin14/filmoteca/wiki/Gu%C3%ADa:-Instalaci%C3%B3n-del-proyecto)
+  * [Sass](https://github.com/pollin14/filmoteca/wiki/Gu%C3%ADa:-Sass)
+* [Webservice](https://github.com/pollin14/filmoteca/wiki/Webservice)
