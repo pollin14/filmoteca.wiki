@@ -1,14 +1,18 @@
-### Especificaciones para el webservices 
+## Tipo de contenido.
 
-#### Obtener las actividades actuales.
-
-**URI:** `/api/activities`
-**HEADERS:**
+Cada solicitud al web service debe llevar los encabezados del tipo de contenido aceptado, el cual sera:
 
 ```text
-Accept-content: application/xml
+Accept-content: application/conaculta+xml
 ```
-**FORMATO**:
+
+## Obtener las actividades actuales.
+
+**Uri:** `/api/activities?month=number`
+
+**Parametros**: `month` es un número entero del 1 al 12. Si el mes no es especificado se usara el mes actual.
+
+**Respuesta**:
 
 El siguiente XML es un ejemplo de la respuesta del webservies con las actividades actuales de la Filmoteca.
 
@@ -63,14 +67,22 @@ El siguiente XML es un ejemplo de la respuesta del webservies con las actividade
 
 ```
 
-#### Obtener los recintos
+## Obtener salas.
+**Descripción**: Recupera un sala con el `{id}` dado.
 
-**URI:** `/api/auditoriums`
-**HEADERS:**
+**Uri**: `/api/auditorims/{id}`
 
-```text
-Accept-content: application/xml
-```
+**Parametros**: 
+  `{id}` de la sala.
+
+## Obtener los recintos
+
+**Descripción**: Recupera todas las salas (recinto). Por el momento no hay ningún filtro ni paginación debido a que la número de salas es muy pequeño.
+
+**Uri:** `/api/auditoriums`
+
+
+**Ejemplo de respuesta**:
 
 ```xml
 <recintos>
