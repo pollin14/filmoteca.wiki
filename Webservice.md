@@ -75,6 +75,20 @@ El siguiente XML es un ejemplo de la respuesta del webservies con las actividade
 **Parametros**: 
   `{id}` de la sala.
 
+**Respuesta**
+
+```xml
+<recinto>
+    <ID_RECINTO_UNAM>2</ID_RECINTO_UNAM>
+    <RECINTO_UNAM>Sharon Wesker</RECINTO_UNAM>
+    <UBICACION>Una dirección haci aun lugar muy muy lejano.</UBICACION>
+    <CAPACIDAD>-0</CAPACIDAD>
+    <TELEFONO>21579919, 20407979</TELEFONO>
+    <EXTENSION/>
+    <CORREO/>
+    <ACTIVO>S</ACTIVO>
+</recinto>
+```
 ## Obtener los recintos
 
 **Descripción**: Recupera todas las salas (recinto). Por el momento no hay ningún filtro ni paginación debido a que la número de salas es muy pequeño.
@@ -82,20 +96,18 @@ El siguiente XML es un ejemplo de la respuesta del webservies con las actividade
 **Uri:** `/api/auditoriums`
 
 
-**Ejemplo de respuesta**:
+**Respuesta**:
 
 ```xml
 <recintos>
     <recinto>
-        <ID_RECINTO_UNAM>1</ID_RECINTO_UNAM>
-        <RECINTO_UNAM>Anfiteatro Simón Bolívar</RECINTO_UNAM>
-        <UBICACION>Antiguo Colegio de San Ildefonso, Justo Sierra 16, Centro Histórico</UBICACION>
-        <CAPACIDAD>450</CAPACIDAD>
-        <TELEFONO>5702-49-80</TELEFONO>
-        <EXTENSION/>
-        <CORREO/>
-        <ACTIVO>S</ACTIVO>
-    </recinto>
-</recintos>
-
+    <ID_RECINTO_UNAM>1</ID_RECINTO_UNAM>
+    <RECINTO_UNAM>Olivera Olivera</RECINTO_UNAM>
+    <UBICACION>Una dirección haci aun lugar muy muy lejano.</UBICACION>
+    <CAPACIDAD>-0</CAPACIDAD>
+    <TELEFONO>21579919, 20407979</TELEFONO>
+    <EXTENSION/>
+    <CORREO/>
+    <ACTIVO>S</ACTIVO>
+</recinto>
 ```
