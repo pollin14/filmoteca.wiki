@@ -9,3 +9,4 @@
   * [Instalación del proyecto](https://github.com/pollin14/filmoteca/wiki/Gu%C3%ADa:-Instalaci%C3%B3n-del-proyecto)
   * [Sass](https://github.com/pollin14/filmoteca/wiki/Gu%C3%ADa:-Sass)
 * [Webservice](https://github.com/pollin14/filmoteca/wiki/Webservice)
+* [CMS](https://github.com/pollin14/filmoteca/wiki/Cms)
