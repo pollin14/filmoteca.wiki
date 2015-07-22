@@ -1,16 +1,21 @@
 ## Tipo de contenido.
 
-Cada solicitud al web service debe llevar los encabezados del tipo de contenido aceptado, el cual sera:
+~~Cada solicitud al web service debe llevar los encabezados del tipo de contenido aceptado, el cual sera:~~
 
-```text
-Accept-content: application/conaculta+xml
-```
 
-## Obtener las actividades actuales.
+~~Accept-content: application/conaculta+xml~~
 
-**Uri:** `/api/activities?month=number`
+## Obtener las actividades de un periodo.
 
-**Parametros**: `month` es un número entero del 1 al 12. Si el mes no es especificado se usara el mes actual.
+**Uri:** `/api/activities/{from?}/{until?}`
+
+**Descripción**:
+
+Regresa un lista de actividades desde la fecha **from** hasta la fecha **until**. Ambos parámetros son opcionales. Si ninguno es dado se entregarán las actividades del mes actual. Sí solo una es dada, la fecha **until** será la fecha actual.
+
+El formato de las fechas es **yyyy-mm-dd**. Ejemplo **2015-01-27**.
+
+**Notas**: los nodos `HORARIOS_ADICIONALES`, `PRECIOS` Y `DESCUENTOS` Siempre regresarán vacío. Porque me da flojera implementarlos.
 
 **Respuesta**:
 
