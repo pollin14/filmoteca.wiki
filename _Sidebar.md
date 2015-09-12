@@ -8,5 +8,6 @@
   * [Instalación de herramientas de desarrollo](https://github.com/pollin14/filmoteca/wiki/Gu%C3%ADa:-Instalaci%C3%B3n-de-herramientas-de-desarrollo)
   * [Instalación del proyecto](https://github.com/pollin14/filmoteca/wiki/Gu%C3%ADa:-Instalaci%C3%B3n-del-proyecto)
   * [Sass](https://github.com/pollin14/filmoteca/wiki/Gu%C3%ADa:-Sass)
+  * [Logs y Errores](https://github.com/pollin14/filmoteca/wiki/Logs)
 * [Webservice](https://github.com/pollin14/filmoteca/wiki/Webservice)
 * [CMS](https://github.com/pollin14/filmoteca/wiki/Cms)
