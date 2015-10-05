@@ -36,7 +36,7 @@ Este comando te pedirá un nombre para las llaves, a este archivo le llamaremos 
 Ahora agregamos las llaves al agente de llaves con los siguientes comandos
 
 ```bash
-eval `ssh-agent -s` 
+eval 'ssh-agent -s' 
 ```
 
 ```bash
@@ -49,13 +49,15 @@ Podemos hacerlo con el comando
 
 ```bash
 xclip -sel clip < ~/.ssh/github_rsa.pub 
-```
 
+o en Mac con el comando
+pbcopy < ~/.ssh/github_rsa.pub 
+```
 o abriendo y copiando manualmente el archivo.
 
 Ahora hay que agregar el contenido copiado previamente al panel de control de Github. La siguiente secuencia de imágenes describe el proceso.
 
- Entrando al panel de control. ![panel de control](https://github-images.s3.amazonaws.com/help/settings/userbar-account-settings.png)
+Entrando al panel de control. ![panel de control](https://github-images.s3.amazonaws.com/help/settings/userbar-account-settings.png)
 
 Entrando al SSH keys. ![entrada del menú SSH keys](https://github-images.s3.amazonaws.com/help/settings/settings-sidebar-ssh-keys.png)
 
