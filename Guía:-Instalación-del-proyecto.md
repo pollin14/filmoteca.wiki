@@ -67,6 +67,12 @@ Pegar la llave y ponerle un título. ![pegando la llave](https://github-images.s
 
 Guardar la llave. ![guardando la llave](https://github-images.s3.amazonaws.com/help/settings/ssh-add-key.png)
 
+Verificar la configuración de la llave pública en GitHub:
+
+```bash
+ssh -T git@github.com
+```
+
 Referencia: [Generando llaves de SSH](https://help.github.com/articles/generating-ssh-keys)
 
 ## Instalación del proyecto
