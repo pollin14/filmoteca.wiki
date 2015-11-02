@@ -14,7 +14,7 @@ El significado de los parámetros es el siguiente:
 
 **user**: Usuario del servidor.
 
-**env**: Ambiente en el cual se desplegara el ambiente. (*staging* y *prod* pueden tener el valor `prod`)
+**env**: Ambiente en el cual el comando debe correr. (*staging* y *prod* pueden tener el valor `prod`)
 
 Entonces el comando de ejemplo desplegara la aplicación en el servidor con IP **192.168.1.12** en la carpeta **/vagrant** usando el usuario **vagrant**. Mientras que la versión que desplegara sera la de la rama **development**.
 
