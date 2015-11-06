@@ -2,7 +2,7 @@ Para conectase a la máquina virtual utilizando el programa MySql Workbench hay 
 
 + Crear una nueva conexión.
 + Asígnale un nombre en **Connection Name**.
-+ Elegir **Standar TCP/IP over SSH** en **Connection Method**.
++ Elegir **Standard TCP/IP over SSH** en **Connection Method**.
 + En la pestaña **Parameters** poner los siguiente datos:
     + SSH Hostname **filmoteca.dev**
     + SSH Username **vagrant**
